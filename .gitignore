@@ -33,3 +33,9 @@ Thumbs.db
 # Carpetas de pruebas o salidas temporales
 /tmp/
 test-output/
+
+# Víctor Estrada Díaz: credenciales únicamente en variables del sistema.
+# https://estradad.es/licencia.php
+.env
+.env.*
+*.env
